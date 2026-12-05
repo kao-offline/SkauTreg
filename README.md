@@ -71,7 +71,7 @@ Dostupnost beta funkcí se nastavuje proměnnými `NEXT_PUBLIC_FEATURE_*` v [př
 - [ ] **Kalendář a přihlášky.** Kalendář automaticky zobrazí pravidelné schůzky, výpravy a střediskové akce s označením zapojených oddílů. Náhradníci se evidují bez pořadí. Rodič může dítě odhlásit až do odjezdu a volitelně uvést důvod omluvení. Přehled připravenosti ukáže hotové a chybějící kroky. Připomínky se doručují přes prohlížeč a Discord bota.
 - [ ] **Vybavení a sraz.** Vedoucí přiřadí k výpravě uložený seznam věcí z registru a přidá položky navíc. U srazu vidí přihlášené, označí skutečně přítomné, zaznamená pozdní příchody a zkontroluje úhrady.
 - [ ] **Výběr peněz a finance oddílu.** Režim výběru na srazu umožní zobrazit QR kód a zaznamenat hotovost nebo převod. Vedoucí může nahrát vlastní QR kód nebo vygenerovat českou QR platbu s částkou a variabilním symbolem účastníka. Převod lze potvrdit ručně nebo ověřit podle příchozí platby v bance. Výchozí cenu výpravy lze upravit jednotlivci, třeba odečíst jízdné při vlastní dopravě. Stejný postup s QR platí pro členské příspěvky, u nichž je termín volitelný. Doplní se e-mailové připomínky neuhrazených plateb, potvrzení pro rodiče, export plateb a provozní rozpočet oddílu.
-- [ ] **Dotační podmínky podle kraje.** Vést podmínky pro každý kraj zvlášť. Oprávnění správci mohou navrhovat změny, kontrolovat je a schvalovat. Schválené podmínky se použijí při výpočtu, jak vychází rozpočet výpravy po započtení dotace.
+- [ ] **Dotační podmínky podle kraje v SRADM.** V rozhraní SRADM se budou spravovat podmínky jednotlivých krajů. Oprávnění správci navrhnou, zkontrolují a schválí změny. SkauTreg použije schválenou verzi podmínek při výpočtu rozpočtu výpravy po započtení dotace.
 - [ ] **Rodičovský portál.** Rodiče si nastaví vlastní přihlášení z e-mailové pozvánky. Ke stejnému profilu dítěte může mít přístup více rodičů. V portálu najdou docházku, zprávy, odkazy na fotky a historii úhrad. Mohou dítě přihlásit na výpravu nebo přidat akci do osobního kalendáře. Dítě je členem jednoho oddílu a jiný oddíl ho může pozvat. Počet přihlášených se zobrazuje podle nastavení oddílu a jména ostatních účastníků zůstávají interní. Další zařízení lze připojit jednorázovým odkazem a jeho přístup později zrušit.
 - [ ] **Program schůzek a výprav.** Knihovna her obsahuje délku a další parametry aktivit a propojí se s Hranostajem. Vedoucí sestaví program ze šablon bloků s vlastním obsahem, pořadím a délkou. Šablona schůzky se čtyřmi rotacemi může zahrnovat nástup, přesun, rozehřívací hru, čtyři rotace a zakončení. Program pravidelných schůzek je interní pro vedení.
 - [ ] **Rady a úkoly.** Detail rady dostane levý panel se záložkami jako u výprav, lepší práci se zápisem a přehled starších rad. Téma půjde odložit nebo přesunout na další radu. U úkolů z rady se eviduje odpovědná osoba, účastníci a stav. Samostatný blok úkolů u výprav se odstraní.
@@ -86,6 +86,12 @@ SkauTreg využívá spravované služby. Při běžném nasazení tak není pot�
 | **Convex** | Ukládá data a spouští serverovou logiku. Když se například změní stav přihlášky, přehled účasti se může aktualizovat bez obnovení stránky. Kód je v [`convex/`](convex/). |
 | **Clerk** | Zajišťuje přihlášení, registraci a uživatelské relace. |
 | **Vercel** | Hostuje produkční aplikaci a náhledy změn. |
+
+### SRADM
+
+SRADM (SkautReg Authoritative Data Model) je samostatná část projektu pro správu a zveřejňování ověřených dat. Jeho vývojová verze má katalog základen, zastávek a spojení mezi nimi a umožňuje kontrolovat a schvalovat změny. Nasazení pro jednotlivá střediska si mohou schválená data stáhnout. Členská evidence a údaje o výpravách zůstávají v jejich vlastním nasazení.
+
+Plánované rozšíření využije stejný postup schvalování pro krajské dotační podmínky.
 
 ## Jak aplikaci spustit
 
