@@ -14,7 +14,6 @@
 
 <p align="center">
   <a href="#co-aplikace-umí">Co aplikace umí</a> ·
-  <a href="#navazující-plán-rozvoje">Plán rozvoje</a> ·
   <a href="#jak-aplikaci-spustit">Jak ji spustit</a> ·
   <a href="#jak-přispět">Jak přispět</a> ·
   <a href="docs/README.md">Dokumentace</a>
@@ -62,21 +61,6 @@ Dostupnost beta funkcí se nastavuje proměnnými `NEXT_PUBLIC_FEATURE_*` v [př
 - [ ] Přikládání účtenek a dalších dokladů přímo k výdajům výpravy.
 - [ ] Sdílení odkazu na fotky nebo alba po výpravě přes odkaz na přihlášku.
 - [ ] Samostatný údaj o tom, komu účastník peníze předal. V současné evidenci lze příjemce uvést do poznámky.
-
-### Navazující plán rozvoje
-
-Podněty z porovnání s Levitiem jsou seskupené podle toho, jak spolu souvisejí při práci v oddílu.
-
-- [ ] **Členové, středisko a oprávnění.** Rozšířit filtrování a export členské evidence, připravit synchronizaci se skautISem a upřesnit, co mohou vidět a dělat externisté a lidé ze střediska. Stejná oprávnění využít u pozvánek pro nečleny.
-- [ ] **Docházka, odborky a bodování.** Přidat evidenci pozdních příchodů jako volitelné nastavení oddílu, upozornění na narozeniny a přehled získaných odborek, kvalifikací a bodů.
-- [ ] **Komunikace s členy a rodiči.** Přidat společnou nástěnku, výběr adresátů podle skupin, šablony zpráv a naplánované odeslání. Doplnit přehled evidovaných otevření e-mailů a možnost předat vybraná čísla do SMS aplikace v telefonu.
-- [ ] **Příprava a přihlašování na výpravy.** Sjednotit výpravy a schůzky v kalendáři, přidat propojení s Google Kalendářem a ukázat, co ještě chybí k připravenosti akce. K přihláškám doplnit kapacitu, seznam zájemců nebo náhradníků a důvod omluvenky. Odhlášení ponechat možné až do odjezdu, aby vedoucí měli aktuální seznam cestujících.
-- [ ] **Vybavení a program.** U výprav umožnit přidat věci navíc a opakovaně použít šablony vybavení. Pro přípravu programu vytvořit knihovnu her a aktivit, šablony programu a propojení s Hranostajem.
-- [ ] **Rady a týmové úkoly.** Zpřehlednit rozhraní oddílové rady a propojit zápisy s konkrétními úkoly. U úkolu evidovat odpovědnou osobu, termín, stav a diskuzi. Na blížící se termín upozornit.
-- [ ] **Platby, příspěvky a rozpočty.** Zlepšit výběr peněz za výpravu, výpočet individuálních částek a nabídku více cen. Přidat členské příspěvky, připomínky úhrad, potvrzení pro plátce, export plateb a provozní rozpočet oddílu. Pro platbu převodem prověřit zobrazení QR kódu u platebních pokynů.
-- [ ] **Rodinný přehled.** Navázat na osobní odkazy bez hesla a spojit aktuální i minulé výpravy a platby všech dětí v rodině, případně z více zapojených organizací. Podle nastavení oddílu ukázat další účastníky a umožnit přidat akci do osobního kalendáře.
-
-**K pozdějšímu rozhodnutí:** družiny, přímý import z Excelu, přizpůsobitelné sloupce a uložené pohledy (pojmenované kombinace filtrů či sloupců), dlouhodobý vývoj docházky a opakované akce. U komunikace sem patří poděkování vedoucím, komentáře a reakce, ankety, zpětná vazba po výpravě a obecné automatické připomínky. U programu zbývá rozhodnout o časových blocích, u plateb o rozsahu online úhrad nad rámec platebních pokynů.
 
 ## Jak to funguje
 
