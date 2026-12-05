@@ -76,6 +76,21 @@ Dostupnost beta funkcí se nastavuje proměnnými `NEXT_PUBLIC_FEATURE_*` v [př
 - [ ] **Program schůzek a výprav.** Knihovna her obsahuje délku a další parametry aktivit a propojí se s Hranostajem. Vedoucí sestaví program ze šablon bloků s vlastním obsahem, pořadím a délkou. Šablona schůzky se čtyřmi rotacemi může zahrnovat nástup, přesun, rozehřívací hru, čtyři rotace a zakončení. Program pravidelných schůzek je interní pro vedení.
 - [ ] **Rady a úkoly.** Detail rady dostane levý panel se záložkami jako u výprav, lepší práci se zápisem a přehled starších rad. Téma půjde odložit nebo přesunout na další radu. U úkolů z rady se eviduje odpovědná osoba, účastníci a stav. Samostatný blok úkolů u výprav se odstraní.
 
+### Pořadí zavádění funkcí
+
+| Etapa | Co přidat | Kdy je hotová |
+| --- | --- | --- |
+| **1. Středisko, oprávnění a evidence** | Role vedení střediska, zástupců a externistů. Organizátoři střediskových akcí z více oddílů. Filtry a export členů, načítání přes `SkautisWrapper` a volitelná evidence pozdních příchodů. | Středisko založí akci a přiřadí organizátory. Vedoucí spravuje evidenci svého oddílu a externista má přístup podle přidělených oprávnění. |
+| **2. Výpravy od přípravy po sraz** | Společný kalendář s automaticky zakládanými pravidelnými schůzkami a označením zapojených oddílů u střediskových akcí. Přehled připravenosti, náhradníci bez pořadí, volitelný důvod omluvenky, odhlášení až do odjezdu a přiřaditelné seznamy věcí. | Vedoucí připraví výpravu a na srazu označí, kdo skutečně dorazil nebo přišel pozdě. |
+| **3. Rady a komunikace** | Záložky, historie rad, lepší zápisy, přesouvání témat a úkoly. Nástěnka se soukromými dotazy, šablony e-mailů, výběr adresátů, plánování odeslání a předávání kontaktů do SMS aplikace. Notifikace v prohlížeči a přes Discord bota. | Vedoucí přesune téma na další radu, přiřadí úkol a dostane připomínku. Rodič položí soukromý dotaz a vedoucí může zveřejnit otázku s odpovědí. |
+| **4. Platby a rozpočet** | Výběr na srazu v hotovosti nebo přes QR, individuální úpravy ceny, členské příspěvky, ověření převodu z bankovních údajů, připomínky, potvrzení, export a rozpočet oddílu. Odhad dotace využije schválené krajské podmínky ze SRADM. | Vedoucí zaznamená úhradu na srazu a převod ověří podle částky a variabilního symbolu. |
+| **5. Rodičovský portál** | Pozvánky e-mailem, vlastní účty více rodičů u jednoho dítěte a správa přihlášených zařízení. Docházka, výpravy, omluvenky, zprávy, fotky, platby a přidání akce do kalendáře. | Dva rodiče se vlastními účty dostanou ke stejnému profilu dítěte a vyřídí přihlášku i platbu. Program schůzek je dostupný jen vedení. |
+| **6. Program a rozvoj členů** | Knihovna her s parametry a odkazy na Hranostaj, šablony programových bloků a schůzek, katalog odborek a evidence splnění a bodů v oddílu. | Vedoucí sestaví schůzku ze společné šablony a zaznamená dítěti splnění odborky. |
+
+**Souběžná práce v SRADM.** Přidat schvalování a verzování katalogů her a programů, odborek a krajských dotačních podmínek. SkauTreg použije schválený katalog v příslušné etapě.
+
+**První milník.** Po prvních dvou etapách půjde projít střediskovou výpravu od založení přes přiřazení organizátorů a přihlášky až po evidenci skutečné účasti na srazu.
+
 ## Jak to funguje
 
 SkauTreg využívá spravované služby. Při běžném nasazení tak není potřeba provozovat vlastní aplikační ani databázový server.
