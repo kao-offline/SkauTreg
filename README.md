@@ -91,7 +91,11 @@ SkauTreg využívá spravované služby. Při běžném nasazení tak není pot�
 
 SRADM (SkautReg Authoritative Data Model) je samostatná část projektu pro správu a zveřejňování ověřených dat. Jeho vývojová verze má katalog základen, zastávek a spojení mezi nimi a umožňuje kontrolovat a schvalovat změny. Nasazení pro jednotlivá střediska si mohou schválená data stáhnout. Členská evidence a údaje o výpravách zůstávají v jejich vlastním nasazení.
 
-Plánované rozšíření využije stejný postup schvalování pro krajské dotační podmínky.
+Stejný postup schvalování se využije pro další sdílená data:
+
+- **Krajské dotační podmínky.** Schválené podmínky použije SkauTreg při výpočtu dotace na výpravu.
+- **Hry a programy.** Společná knihovna her s délkou, pomůckami a dalšími parametry, odkazy na Hranostaj a šablony programových bloků i celých schůzek.
+- **Odborky.** Společný katalog odborek a jejich požadavků. Splnění konkrétní odborky eviduje oddíl u dítěte ve své instalaci.
 
 ## Jak aplikaci spustit
 
