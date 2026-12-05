@@ -14,6 +14,7 @@
 
 <p align="center">
   <a href="#co-aplikace-umí">Co aplikace umí</a> ·
+  <a href="#plán-rozvoje">Plán rozvoje</a> ·
   <a href="#jak-aplikaci-spustit">Jak ji spustit</a> ·
   <a href="#jak-přispět">Jak přispět</a> ·
   <a href="docs/README.md">Dokumentace</a>
@@ -61,6 +62,18 @@ Dostupnost beta funkcí se nastavuje proměnnými `NEXT_PUBLIC_FEATURE_*` v [př
 - [ ] Přikládání účtenek a dalších dokladů přímo k výdajům výpravy.
 - [ ] Sdílení odkazu na fotky nebo alba po výpravě přes odkaz na přihlášku.
 - [ ] Samostatný údaj o tom, komu účastník peníze předal. V současné evidenci lze příjemce uvést do poznámky.
+
+### Plán rozvoje
+
+- [ ] **Středisko a oprávnění.** Středisko založí vlastní akci a přiřadí organizátory z oddílů. Vedoucí střediska a jeho zástupci mohou nahlížet do všech oddílů střediska a kontrolovat jejich agendu. Externisté mají přístup podle přidělených oprávnění.
+- [ ] **Členská evidence a docházka.** V evidenci půjde filtrovat podle všech evidovaných údajů a vyexportovat kompletní data. Údaje ze skautISu se budou načítat přes projekt `SkautisWrapper`. Profil dítěte zahrne odborky, kvalifikace a body. Zaznamenávání pozdních příchodů si oddíl zapne nebo vypne v globálním nastavení. Grafy pro jednotlivé děti už existují. Další přehledy docházky mají nižší prioritu.
+- [ ] **Komunikace s rodiči a členy.** Na nástěnku přispívají vedoucí. Rodič může poslat soukromý dotaz a vedoucí z něj může zveřejnit otázku s odpovědí. Vedoucí vybírají adresáty podle družiny, oddílu nebo akce a svých oprávnění. Organizátor střediskové akce může poslat zprávu v rozsahu střediska. V registru budou šablony e-mailů s možností naplánovat odeslání. Pro SMS se předávají vybrané kontakty do telefonu.
+- [ ] **Kalendář a přihlášky.** Kalendář automaticky zobrazí pravidelné schůzky, výpravy a střediskové akce s označením zapojených oddílů. Náhradníci se evidují bez pořadí. Rodič může dítě odhlásit až do odjezdu a volitelně uvést důvod omluvení. Přehled připravenosti ukáže hotové a chybějící kroky. Připomínky se doručují přes prohlížeč a Discord bota.
+- [ ] **Vybavení a sraz.** Vedoucí přiřadí k výpravě uložený seznam věcí z registru a přidá položky navíc. U srazu vidí přihlášené, označí skutečně přítomné, zaznamená pozdní příchody a zkontroluje úhrady.
+- [ ] **Výběr peněz a finance oddílu.** Režim výběru na srazu umožní zobrazit QR kód a zaznamenat hotovost nebo převod. Vedoucí může nahrát vlastní QR kód nebo vygenerovat českou QR platbu s částkou a variabilním symbolem účastníka. Převod lze potvrdit ručně nebo ověřit podle příchozí platby v bance. Výchozí cenu výpravy lze upravit jednotlivci, třeba odečíst jízdné při vlastní dopravě. Stejný postup s QR platí pro členské příspěvky, u nichž je termín volitelný. Doplní se e-mailové připomínky neuhrazených plateb, potvrzení pro rodiče, export plateb a provozní rozpočet oddílu.
+- [ ] **Rodičovský portál.** Rodiče si nastaví vlastní přihlášení z e-mailové pozvánky. Ke stejnému profilu dítěte může mít přístup více rodičů. V portálu najdou docházku, zprávy, odkazy na fotky a historii úhrad. Mohou dítě přihlásit na výpravu nebo přidat akci do osobního kalendáře. Dítě je členem jednoho oddílu a jiný oddíl ho může pozvat. Počet přihlášených se zobrazuje podle nastavení oddílu a jména ostatních účastníků zůstávají interní. Další zařízení lze připojit jednorázovým odkazem a jeho přístup později zrušit.
+- [ ] **Program schůzek a výprav.** Knihovna her obsahuje délku a další parametry aktivit a propojí se s Hranostajem. Vedoucí sestaví program ze šablon bloků s vlastním obsahem, pořadím a délkou. Šablona schůzky se čtyřmi rotacemi může zahrnovat nástup, přesun, rozehřívací hru, čtyři rotace a zakončení. Program pravidelných schůzek je interní pro vedení.
+- [ ] **Rady a úkoly.** Detail rady dostane levý panel se záložkami jako u výprav, lepší práci se zápisem a přehled starších rad. Téma půjde odložit nebo přesunout na další radu. U úkolů z rady se eviduje odpovědná osoba, účastníci a stav. Samostatný blok úkolů u výprav se odstraní.
 
 ## Jak to funguje
 
